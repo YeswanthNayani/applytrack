@@ -95,7 +95,7 @@ applytrack/
 **Prerequisites:** Node.js 18 or newer, Git, and a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster (or a local MongoDB).
 
 ```bash
-git clone https://github.com/<your-username>/applytrack.git
+git clone https://github.com/<YeswanthNayani>/applytrack.git
 cd applytrack
 ```
 
@@ -247,4 +247,4 @@ Document 3 to 5 activities in this format. Keep each one honest and specific.
 
 ## Author
 
-TODO: your name · your email or LinkedIn · your GitHub profile
+TODO: Yeswanth Nayani · yeswanthnayani@gmail.com
