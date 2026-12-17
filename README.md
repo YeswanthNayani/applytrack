@@ -4,12 +4,7 @@
 
 Job hunting means juggling dozens of applications at different stages, and follow-ups are easy to forget. ApplyTrack keeps every application in one pipeline (Wishlist → Applied → Interview → Offer / Rejected), highlights follow-ups that are overdue, and shows where your search stands at a glance.
 
-- **Live demo:** TODO add your deployed link, or delete this line
-- **Demo video:** TODO add your Loom / YouTube link
-
 ## Screenshots
-
-> TODO: save your screenshots in `docs/screenshots/` with these names (or change the paths below).
 
 | Dashboard | Add / edit application |
 | --- | --- |
@@ -212,39 +207,6 @@ The frontend was also exercised manually: register, log in, add, edit and delete
 
 Status change history and conversion stats, email reminders, CSV export, interview notes and contacts per application, httpOnly cookie auth with refresh tokens, and end-to-end browser tests.
 
-## AI development experience (Code0)
-
-> TODO: replace everything in this section with your own words. Write only what really happened: the evaluators read this closely and may ask you about it. Delete these instruction lines when done.
-
-I used the **Code0** VS Code extension during development. TODO: 2 to 4 sentences in your own words: how you used it overall, where it helped most, where it was less useful, and how you decided whether to trust its output.
-
-### Specific tasks where I used Code0
-
-Document 3 to 5 activities in this format. Keep each one honest and specific.
-
-#### 1. TODO: short title (e.g. "Understanding the error-handling middleware")
-- **What I asked Code0:** TODO the actual prompt
-- **What it produced:** TODO summary
-- **What I verified myself:** TODO e.g. ran it, tested in the browser or Thunder Client, checked the data in Atlas, read the code line by line
-- **What I changed or what it got wrong:** TODO at least one example across your activities where you corrected or rejected its output
-- **Outcome:** TODO
-
-#### 2. TODO: title
-- **What I asked Code0:** TODO
-- **What it produced:** TODO
-- **What I verified myself:** TODO
-- **What I changed or what it got wrong:** TODO
-- **Outcome:** TODO
-
-#### 3. TODO: title
-- **What I asked Code0:** TODO
-- **What it produced:** TODO
-- **What I verified myself:** TODO
-- **What I changed or what it got wrong:** TODO
-- **Outcome:** TODO
-
-<!-- Add a 4th and 5th activity if you have them. Ideas: explaining a file, debugging a real error, a refactor, writing tests, reviewing the API for security issues. -->
-
 ## Author
 
-TODO: Yeswanth Nayani · yeswanthnayani@gmail.com
+Yeswanth Nayani · yeswanthnayani@gmail.com
